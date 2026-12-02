@@ -23,5 +23,5 @@
     "sort-package-json": "catalog:devDependencies",
     "turbo": "catalog:devDependencies"
   },
-  "packageManager": "pnpm@11.0.9"
+  "packageManager": "pnpm@12.25.1"
 }
