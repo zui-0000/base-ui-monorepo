@@ -11,9 +11,9 @@ export default defineConfig(({ mode }) => ({
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      "@packages/ui": resolve(__dirname, "../../packages/ui/src"),
-      "@ui": resolve(__dirname, "../../packages/ui/src"),
-      "~": resolve(__dirname, "./src"),
+      "@packages/ui": resolve(import.meta.dirname, "../../packages/ui/src"),
+      "@ui": resolve(import.meta.dirname, "../../packages/ui/src"),
+      "~": resolve(import.meta.dirname, "./src"),
     },
   },
 }));
