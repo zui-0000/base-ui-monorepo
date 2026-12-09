@@ -1,5 +1,7 @@
 # base-ui-monorepo
 
+## セットアップ
+
 ```sh
 mise install
 ```
